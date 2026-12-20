@@ -1,0 +1,33 @@
+{
+  "brand": "Local Studio",
+  "theme": "ink",
+  "scenes": [
+    {"id": "s1", "type": "title", "kicker": "Explainer",
+     "title": "Videos made **on your Mac**",
+     "sub": "No cloud. No subscriptions. No uploads.",
+     "say": "What if every explainer video you need could be made right here, on your own computer?"},
+    {"id": "s2", "type": "chat", "title": "Assistant",
+     "messages": [
+       {"from": "user", "text": "Make a 30-second explainer about our new app.", "cue": "you"},
+       {"from": "ai", "text": "Script written. Voice recorded. Rendering 900 frames now...", "cue": "it"}],
+     "say": "You describe the idea in one line. It writes the script, records the voice, and animates every scene."},
+    {"id": "s3", "type": "steps", "title": "Four steps, all offline",
+     "items": [{"text": "Script", "cue": "script"}, {"text": "Deep voice", "cue": "voice"},
+               {"text": "Animate", "cue": "animation"}, {"text": "Render", "cue": "render"}],
+     "say": "First the script. Then a deep, studio voice. Then the animation. And finally a frame perfect render."},
+    {"id": "s4", "type": "compare", "title": "Why local wins",
+     "left": {"title": "Cloud tools", "items": ["Monthly fees", "Upload your data", "Rate limits"], "cue": "cloud"},
+     "right": {"title": "On your Mac", "items": ["Free forever", "Private by default", "Unlimited renders"], "cue": "here"},
+     "say": "Cloud tools charge you every month and see your data. Here, everything stays private and free."},
+    {"id": "s5", "type": "stat", "value": 100, "suffix": "%", "ring": true, "label": "of the work happens on this machine",
+     "say": "One hundred percent of the work happens on this machine."},
+    {"id": "s6", "type": "chart", "title": "Cost per video", "prefix": "$",
+     "bars": [{"label": "Agency", "value": 900, "cue": "agency"}, {"label": "Cloud AI", "value": 60, "cue": "cloud"},
+              {"label": "Local", "value": 0, "cue": "local", "highlight": true}],
+     "say": "An agency might charge nine hundred dollars. A cloud tool, sixty. Local costs nothing."},
+    {"id": "s7", "type": "quote", "text": "Make it once. Make it **yours**.", "by": "The local way",
+     "say": "Make it once. Make it yours."},
+    {"id": "s8", "type": "end", "title": "Start creating", "sub": "Write a scene file. Press render.", "cta": "Make your first video",
+     "say": "Write a scene file, press render, and your explainer is ready in minutes."}
+  ]
+}

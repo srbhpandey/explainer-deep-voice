@@ -1,0 +1,52 @@
+/* ---- Comic theme + "page" scenes (templates/types/page.js) ---- */
+body.comic { --bg:#f2e6c9; --fg:#111; --muted:#4a4030; --accent:#ffd23f; --accent2:#06eaf8; --card:#fff; --line:#111; }
+body.comic .blob { display:none; }
+body.comic .grid { opacity:.16; background-image:radial-gradient(#c0392b 22%, transparent 26%); background-size:1.6vmin 1.6vmin; mask-image:none; }
+body.comic .brand { color:#111; opacity:.85; top:2.2vmin; left:4vmin; font-family:Impact,"Arial Black",sans-serif; font-weight:400; letter-spacing:.18em; font-size:2.6vmin; }
+body.comic .progress { height:.9vmin; background:linear-gradient(90deg,#e5322d,#ffd23f); }
+.t-page .inner { width:94%; max-width:none; height:91%; margin-top:2.5vh; }
+.cpage { position:relative; width:100%; height:100%; }
+.panel { position:absolute; overflow:hidden; background:#06122e; border:1vmin solid #111; box-shadow:1.4vmin 1.4vmin 0 #111; opacity:0; }
+.panel::after { content:""; position:absolute; inset:0; pointer-events:none; opacity:.12; mix-blend-mode:multiply;
+  background-image:radial-gradient(#000 28%, transparent 32%); background-size:1.1vmin 1.1vmin; }
+.panel .shake, .panel .cam { position:absolute; inset:0; }
+.panel svg.sky, .panel svg.fx { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.panel img.art { position:absolute; max-width:none; }
+.flyer { position:absolute; left:0; top:0; border-radius:50%; overflow:hidden; border:.8vmin solid #06eaf8; opacity:0;
+  box-shadow:0 0 0 .6vmin #111, -6vmin 3vmin 6vmin rgba(6,234,248,.55); }
+.flyer img.art { position:absolute; }
+/* lettering */
+.ccap { position:absolute; z-index:5; max-width:78%; background:#ffe14d; color:#111; border:.6vmin solid #111; padding:1.1vmin 2vmin;
+  font-family:"Avenir Next Condensed","Arial Narrow",sans-serif; font-weight:800; font-size:3.4vmin; line-height:1.15; text-transform:uppercase; letter-spacing:.02em;
+  box-shadow:.7vmin .7vmin 0 #111; }
+.ccap.tl { left:2.2vmin; top:2.2vmin; } .ccap.tr { right:2.2vmin; top:2.2vmin; text-align:right; }
+.ccap.bl { left:2.2vmin; bottom:2.2vmin; } .ccap.br { right:2.2vmin; bottom:2.2vmin; text-align:right; }
+.bal { position:absolute; z-index:6; transform:translate(-50%,-50%); background:#fff; color:#111; border:.55vmin solid #111; border-radius:50%;
+  padding:3vmin 3.4vmin; text-align:center; font-family:"Chalkboard SE","Comic Sans MS",sans-serif; font-weight:700; font-size:3.5vmin; line-height:1.15;
+  text-transform:uppercase; opacity:0; }
+.bal::before, .bal::after { content:""; position:absolute; width:0; height:0; border-style:solid; }
+.bal.tail-bl::before { left:22%; bottom:-4.4vmin; border-width:4.4vmin 3.4vmin 0 0; border-color:#111 transparent transparent; }
+.bal.tail-bl::after  { left:calc(22% + .7vmin); bottom:-3.3vmin; border-width:3.4vmin 2.4vmin 0 0; border-color:#fff transparent transparent; }
+.bal.tail-br::before { right:22%; bottom:-4.4vmin; border-width:4.4vmin 0 0 3.4vmin; border-color:#111 transparent transparent; }
+.bal.tail-br::after  { right:calc(22% + .7vmin); bottom:-3.3vmin; border-width:3.4vmin 0 0 2.4vmin; border-color:#fff transparent transparent; }
+.bal.tail-tl::before { left:22%; top:-4.4vmin; border-width:0 3.4vmin 4.4vmin 0; border-color:transparent transparent #111; }
+.bal.tail-tl::after  { left:calc(22% + .7vmin); top:-3.3vmin; border-width:0 2.4vmin 3.4vmin 0; border-color:transparent transparent #fff; }
+.bal.tail-tr::before { right:22%; top:-4.4vmin; border-width:0 0 4.4vmin 3.4vmin; border-color:transparent transparent #111; }
+.bal.tail-tr::after  { right:calc(22% + .7vmin); top:-3.3vmin; border-width:0 0 3.4vmin 2.4vmin; border-color:transparent transparent #fff; }
+.bal.tail-none::before, .bal.tail-none::after { display:none; }
+/* Robot sidekicks speak in square cyan balloons; aliens in slime green; shouts in red */
+.bal.bot { border-radius:1.2vmin; background:#011141; color:#06eaf8; border-color:#06eaf8; font-family:"Avenir Next Condensed","Arial Narrow",sans-serif; font-weight:800; letter-spacing:.06em; }
+.bal.bot::after { border-top-color:#011141 !important; border-bottom-color:#011141 !important; }
+.bal.bot::before { border-top-color:#06eaf8 !important; border-bottom-color:#06eaf8 !important; }
+.bal.alien { background:#b6ff5c; border-radius:46% 54% 42% 58% / 55% 45% 55% 45%; }
+.bal.alien::after { border-top-color:#b6ff5c !important; border-bottom-color:#b6ff5c !important; }
+.bal.shout { font-size:4.2vmin; color:#d81f26; border-width:.8vmin; }
+.ctext { position:absolute; z-index:7; white-space:nowrap; opacity:0; line-height:.9; text-align:center; }
+.sfxw { --sfx:#ffd23f; font-family:Impact,"Arial Black",sans-serif; color:var(--sfx); -webkit-text-stroke:.45vmin #111; letter-spacing:.02em;
+  text-shadow:.9vmin .9vmin 0 #111, 1.4vmin 1.4vmin 0 #e5322d; }
+.cover-title { font-family:Impact,"Arial Black",sans-serif; color:#ffd23f; -webkit-text-stroke:.5vmin #111; text-shadow:1vmin 1vmin 0 #e5322d, 1.6vmin 1.6vmin 0 #111;
+  text-transform:uppercase; white-space:normal; width:92%; }
+.cover-kicker { font-family:"Avenir Next Condensed",sans-serif; font-weight:800; color:#fff; background:#e5322d; padding:.8vmin 2.4vmin; border:.5vmin solid #111;
+  letter-spacing:.2em; text-transform:uppercase; }
+.end-title { font-family:Impact,"Arial Black",sans-serif; color:#fff; -webkit-text-stroke:.4vmin #111; text-shadow:.9vmin .9vmin 0 #06eaf8, 1.5vmin 1.5vmin 0 #111; }
+.cimg { position:absolute; z-index:6; opacity:0; filter:drop-shadow(1vmin 1vmin 0 rgba(0,0,0,.6)); }
